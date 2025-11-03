@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Quiz Application</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- STEP 1: User Details -->
+    <div id="step1">
+      <h1>Enter Your Details</h1>
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+      </div>
+      <div class="form-group">
+        <label>Roll Number</label>
+        <input type="text" id="roll" placeholder="Enter your roll number" required />
+      </div>
+      <div class="form-group">
+        <label>Institute</label>
+        <input type="text" id="institute" placeholder="Enter your institute name" required />
+      </div>
+      <button class="btn" id="next1">Next</button>
+    </div>
+  
+    <!-- STEP 2: Show Details -->
+    <div id="step2" class="hide">
+      <h1>Your Details</h1>
+      <div class="details-card">
+        <p><b>Name:</b> <span id="d-name"></span></p>
+        <p><b>Email:</b> <span id="d-email"></span></p>
+        <p><b>Roll Number:</b> <span id="d-roll"></span></p>
+        <p><b>Institute:</b> <span id="d-institute"></span></p>
+      </div>
+      <button class="btn" id="startQuiz">Start Quiz</button>
+    </div>
+  
+    <!-- STEP 3: Quiz -->
+    <div id="step3" class="hide">
+      <h1>Quiz Time!</h1>
+      <div class="timer">Time left: <span id="timer">10</span>s</div>
+      <div class="question" id="question"></div>
+      <div class="options" id="options"></div>
+    </div>
+  
+    <!-- STEP 4: Result -->
+    <div id="step4" class="hide">
+      <h1>Quiz Result</h1>
+      <div class="details-card">
+        <p><b>Name:</b> <span id="r-name"></span></p>
+        <p><b>Email:</b> <span id="r-email"></span></p>
+        <p><b>Roll Number:</b> <span id="r-roll"></span></p>
+        <p><b>Institute:</b> <span id="r-institute"></span></p>
+      </div>
+  
+      <div class="stats">
+        <p><b>Total Questions:</b> <span id="total"></span></p>
+        <p><b>Correct Answers:</b> <span id="correct"></span></p>
+        <p><b>Wrong Answers:</b> <span id="wrong"></span></p>
+        <p><b>Missed Questions:</b> <span id="missed"></span></p>
+        <p><b>Percentage:</b> <span id="percent"></span>%</p> 
+      </div>
+
+    <div class="score" id="score"></div>
+    <div id="resultMsg" class="result-msg"></div>
+  
+      <button class="btn" id="restart">Restart</button>
+    </div>
+  </div>
+  
+</body>
+
+
+<script src="./app.js"></script>
+</html>
